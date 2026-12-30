@@ -20,7 +20,7 @@ From the repository root, start a static server:
 python3 -m http.server 8000
 ```
 
-Open <http://localhost:8000>. Opening `index.html` directly also works for most of the page, but a local server is the preferred check. Internet access is required for CDN assets, fonts, analytics, and the Calendly widget.
+Open <http://localhost:8000>. Opening `index.html` directly also works for most of the page, but a local server is the preferred check. Internet access is required for CDN assets, fonts, and analytics.
 
 Do not run `npm install` or look for a production build unless package tooling is deliberately added later.
 
@@ -47,7 +47,7 @@ There are no repository test, lint, or build commands. After changes, manually v
 4. Both qualification tabs show the correct panel and active styling.
 5. Project and social links go to the intended destinations.
 6. Images render with useful alternative text and without layout distortion.
-7. The Calendly embed and CDN-hosted Tailwind, Google Fonts, and Font Awesome assets load when network access is available.
+7. The Calendly link opens the intended scheduling page, and the CDN-hosted Tailwind, Google Fonts, and Font Awesome assets load when network access is available.
 
 ## Deployment notes
 
