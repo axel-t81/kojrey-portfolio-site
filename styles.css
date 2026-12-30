@@ -24,3 +24,23 @@
 html {
     scroll-behavior: smooth;
 }
+
+.project-media {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.project-media::before {
+    content: "";
+    position: absolute;
+    inset: -1.5rem;
+    background-image: var(--project-image);
+    background-position: center;
+    background-size: cover;
+    filter: blur(24px);
+}
+
+.project-media img {
+    position: relative;
+}
