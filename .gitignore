@@ -5,7 +5,50 @@
 .Spotlight-V100
 .Trashes
 
-# Optional: IDE files
+# Windows and Linux
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+
+# Editors and IDEs
 .idea/
 .vscode/
 *.swp
+*.swo
+*.swn
+
+# Local agent instructions
+/AGENTS.md
+
+# Environment variables and private keys
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output, coverage, and caches
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.tmp/
+tmp/
+
+# Local deployment configuration
+.netlify/
+.vercel/
