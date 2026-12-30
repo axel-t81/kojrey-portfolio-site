@@ -71,8 +71,23 @@ html {
     transform: scaleX(1);
 }
 
+.nav-contact-link::after {
+    display: none;
+}
+
+.nav-contact-link.nav-active {
+    color: #ffffff;
+    background: #2563eb;
+    box-shadow: 0 4px 12px rgb(37 99 235 / 0.25);
+    transform: translateY(-1px);
+}
+
 @media (prefers-reduced-motion: reduce) {
     .nav-section-link::after {
         transition: none;
+    }
+
+    .nav-contact-link.nav-active {
+        transform: none;
     }
 }
