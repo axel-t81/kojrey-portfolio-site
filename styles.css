@@ -44,3 +44,35 @@ html {
 .project-media img {
     position: relative;
 }
+
+.nav-section-link {
+    position: relative;
+}
+
+.nav-section-link::after {
+    content: "";
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0.25rem;
+    left: 0.75rem;
+    height: 2px;
+    border-radius: 9999px;
+    background: #2563eb;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 200ms ease;
+}
+
+.nav-section-link.nav-active {
+    color: #2563eb;
+}
+
+.nav-section-link.nav-active::after {
+    transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-section-link::after {
+        transition: none;
+    }
+}
